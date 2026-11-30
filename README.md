@@ -1,4 +1,4 @@
-E-Store is a responsive front-end e-commerce web application built for a curated luxury and lifestyle watch storefront. Designed to simulate a complete online retail experience, it pairs modular front-end styling and automated build tools with an interactive customer support assistant.
+**E-Store is a responsive front-end e-commerce web application built for a curated luxury and lifestyle watch storefront. Designed to simulate a complete online retail experience, it pairs modular front-end styling and automated build tools with an interactive customer support assistant.**
 
 Home Page :
 
