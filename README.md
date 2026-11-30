@@ -1,3 +1,5 @@
+E-Store is a responsive front-end e-commerce web application built for a curated luxury and lifestyle watch storefront. Designed to simulate a complete online retail experience, it pairs modular front-end styling and automated build tools with an interactive customer support assistant.
+
 Home Page :
 
 <img width="1342" height="609" alt="Home Page" src="https://github.com/user-attachments/assets/f5779d0f-9cdb-4c09-9e0a-a22a9be168f3" />
@@ -50,6 +52,7 @@ Clone the repository
 
 Bash
 git clone [https://github.com/musamazahid2002/E-Store.git](https://github.com/musamazahid2002/E-Store.git)
+
 cd E-Store
 
 Install dependencies
