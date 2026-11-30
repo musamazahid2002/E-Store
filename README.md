@@ -38,10 +38,24 @@ Chatbot Image :
 
 <img width="345" height="571" alt="AI Chatbot" src="https://github.com/user-attachments/assets/e54e9cb4-6259-4a10-bded-0687ecf8d062" />
 
+------------------------------------------------------------------------------------------------------------------------------------------
 
 
+🚀 Local Setup & Build Workflow Prerequisites
+Node.js & npm installed on your machine
+Git
 
+Installation & Running Locally
+Clone the repository
 
+Bash
+git clone [https://github.com/musamazahid2002/E-Store.git](https://github.com/musamazahid2002/E-Store.git)
+cd E-Store
+
+Install dependencies
+
+Bash
+npm install
 
 
 
